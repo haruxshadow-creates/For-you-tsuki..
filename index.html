@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Little Something for Tsuki</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section id="intro">
+  <div class="intro-card">
+    <svg class="intro-moon" viewBox="0 0 100 100" aria-hidden="true"><path d="M62 10a42 42 0 1 0 28 66A34 34 0 0 1 62 10z" fill="#DCE5F1"/><circle cx="82" cy="22" r="1.8" fill="#DCE5F1"/><circle cx="90" cy="40" r="1.2" fill="#DCE5F1"/></svg>
+    <h1>A Little Something<br>for Tsuki</h1>
+    <p>Made with memories, little moments, and a thousand unspoken feelings.</p>
+    <button id="openBtn" type="button">OPEN YOUR GIFT</button>
+  </div>
+</section>
+
+<main id="app" hidden>
+  <div id="rotateHint" hidden>Tip: turn your phone sideways for a bigger book. You can also pinch or use + / − to zoom.</div>
+  <div id="stage"><div id="book"></div></div>
+  <button class="edge edge-l" id="edgeL" aria-label="Previous page"></button>
+  <button class="edge edge-r" id="edgeR" aria-label="Next page"></button>
+  <nav id="bar" aria-label="Book controls">
+    <button id="homeBtn" title="Back to cover" aria-label="Back to cover">⌂</button>
+    <button id="prevBtn" title="Previous" aria-label="Previous page">‹</button>
+    <span id="counter">Cover</span>
+    <button id="nextBtn" title="Next" aria-label="Next page">›</button>
+    <i class="sep"></i>
+    <button id="zoomOut" title="Zoom out" aria-label="Zoom out">−</button>
+    <button id="zoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+    <button id="fsBtn" title="Fullscreen" aria-label="Fullscreen">⛶</button>
+    <i class="sep"></i>
+    <button id="musicBtn" class="tog on" title="Music on/off" aria-pressed="true">♪ Music</button>
+    <button id="sfxBtn" class="tog on" title="Sound effects on/off" aria-pressed="true">✧ Sounds</button>
+  </nav>
+</main>
+<div id="lightbox" hidden><img alt=""><button aria-label="Close">×</button></div>
+
+<script src="vendor/page-flip.browser.js"></script>
+<script src="js/content.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/book.js"></script>
+</body>
+</html>
